@@ -81,6 +81,9 @@ displayed if the 'eventbrite' field in the header is not set.
 </script>
 {% endif %}
 
+<h2 id="registration">Registration</h2>
+
+<p>Please register by <strong>January 1st</strong> with the <strong><a href="https://forms.gle/Po7jNcknLV8rrmqL7">January 2027 Software Carpentry registration form.</a></strong></p>
 
 <h2 id="general">General Information</h2>
 
